@@ -1,4 +1,4 @@
-# LaminDBAgent
+# LaminDB
 
 Read a LaminDB instance's registry with the lamindb library: search and filter artifacts, collections, runs, features and labels, and describe a record with its lineage. Read only; your key goes only to Lamin.
 
@@ -59,6 +59,27 @@ Push a tag `vX.Y.Z` equal to the manifest version to publish a release. The rele
 workflow refuses any other tag. Do not edit `src/lamindbagent/_kit/` or `tests/kit_testing/`:
 they are vendored from the kit in the Biorouter repository
 (`scripts/brxt-adapter-kit/`, documented in `docs/extensions/brxt-adapter-kit.md`).
+
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+### Sources
+
+| Source | Version | Licence | Credit |
+| --- | --- | --- | --- |
+| [lamindb](https://github.com/laminlabs/lamindb) | 2.12.2 | Apache-2.0 | Lamin Labs |
+| [lamindb-setup](https://github.com/laminlabs/lamindb-setup) | 1.28.0 | Apache-2.0 | Lamin Labs |
+| [fastmcp](https://github.com/PrefectHQ/fastmcp) | 4.2.4 | Apache-2.0 | Prefect |
+| [httpx](https://github.com/encode/httpx) | 0.28.1 | BSD-3-Clause | Encode OSS Ltd |
+| [pydantic](https://github.com/pydantic/pydantic) | 2.13.4 | MIT | Pydantic Services Inc. and individual contributors |
+| [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 2.3.0 | MIT | Anthropic, PBC |
+
+### Service credit
+
+- [LaminHub](https://lamin.ai/) is credited to Lamin Labs. [Lamin’s Terms](https://legal.lamin.ai/terms), updated October 20, 2026 and reviewed November 29, 2026, identify Lamin Labs Inc. as the contracting party for Free and Pro plans. For Team and Enterprise plans, the contracting party is Lamin Labs GmbH when the billing country is in the EEA, the UK or Switzerland, and Lamin Labs Inc. elsewhere.
 
 ## License
 
