@@ -81,6 +81,8 @@ Original work of the Baranzini Lab.
 
 - [LaminHub](https://lamin.ai/) is credited to Lamin Labs. [Lamin’s Terms](https://legal.lamin.ai/terms), updated October 20, 2026 and reviewed November 29, 2026, identify Lamin Labs Inc. as the contracting party for Free and Pro plans. For Team and Enterprise plans, the contracting party is Lamin Labs GmbH when the billing country is in the EEA, the UK or Switzerland, and Lamin Labs Inc. elsewhere.
 
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
