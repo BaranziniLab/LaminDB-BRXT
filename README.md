@@ -79,7 +79,7 @@ Original work of the Baranzini Lab.
 
 ### Service credit
 
-- [LaminHub](https://lamin.ai/) is credited to Lamin Labs. [Lamin’s Terms](https://legal.lamin.ai/terms), updated October 20, 2026 and reviewed November 29, 2026, identify Lamin Labs Inc. as the contracting party for Free and Pro plans. For Team and Enterprise plans, the contracting party is Lamin Labs GmbH when the billing country is in the EEA, the UK or Switzerland, and Lamin Labs Inc. elsewhere.
+- [LaminHub](https://lamin.ai/) is credited to Lamin Labs. [Lamin’s Terms](https://legal.lamin.ai/terms), updated October 20, 2026 and reviewed November 29, 2026, identify Lamin Labs Inc. as the contracting party for Free and Pro plans. For Team and Enterprise plans, the contracting party is Lamin Labs GmbH when the billing country is in the EEA, the UK or Switzerland, and Lamin Labs Inc. elsewhere. The order form determines the contracting party if it names a Lamin company. A signed Team or Enterprise agreement can amend the published terms and takes precedence where they conflict.
 
 Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
 
