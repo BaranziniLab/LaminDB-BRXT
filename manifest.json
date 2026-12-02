@@ -2,9 +2,9 @@
   "name": "lamindbagent",
   "display_name": "LaminDBAgent",
   "description": "Read a LaminDB instance's registry with the lamindb library: search and filter artifacts, collections, runs, features and labels, and describe a record with its lineage. Read only; your key goes only to Lamin.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "entry_point": "lamindbagent",
-  "repository": "https://github.com/BaranziniLab/LaminDBAgent",
+  "repository": "https://github.com/BaranziniLab/biorouter-lamindb",
   "license": "Apache-2.0",
   "tools_count": 6,
   "env_vars": [
