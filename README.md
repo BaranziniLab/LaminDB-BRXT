@@ -1,8 +1,10 @@
 # LaminDB
 
+A Biorouter extension for LaminDB.
+
 Read a LaminDB instance's registry with the lamindb library: search and filter artifacts, collections, runs, features and labels, and describe a record with its lineage. Read only; your key goes only to Lamin.
 
-Current version: **0.3.0**
+Current version: **0.3.1**
 
 This release adds read-only registry tools on `lamindb` 2.12.2 (Apache-2.0): `lamindb_instance`, `lamindb_search`, `lamindb_query` and `lamindb_describe`. lamindb connects to your instance itself; the extension keeps lamindb's settings in its own data folder (your `~/.lamin` is not read), hands it your key as `LAMIN_API_KEY` inside its own process, and never saves or deletes anything.
 
